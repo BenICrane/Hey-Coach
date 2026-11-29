@@ -22,13 +22,13 @@ Every block focuses on aerobic endurance. Build weeks increase by about 10% on t
 | 2: Aerobic endurance | Build | 9 – 15 Nov | 57 | 18 | +10% on 52 km |
 | | Build | 16 – 22 Nov | 59 | 16 | Ill. 8.9 km done |
 | | Build | 23 – 29 Nov | 65 | 18 | Ill. 34 km of short easy runs done |
-| 3: Return and rebuild | Build | 30 Nov – 6 Dec | 39 | 9 | +15% on 34 km. Easy only, strides from Thursday |
-| | Build | 7 – 13 Dec | 45 | 13 | +15% |
-| | Build | 14 – 20 Dec | 52 | 15 | +15%. Back to the pre-illness level |
-| | Recovery | 21 – 27 Dec | 40 | 12 | Christmas week |
-| 4: Aerobic endurance | Build | 28 Dec – 3 Jan | 57 | 16 | +10% on 52 km |
+| 3: Aerobic endurance | Build | 30 Nov – 6 Dec | 52 | 15 | Straight back to the 51.8 km of 9 – 15 Nov (agreed 29 Nov) |
+| | Build | 7 – 13 Dec | 57 | 16 | +10% |
+| | Build | 14 – 20 Dec | 63 | 18 | +10% |
+| | Recovery | 21 – 27 Dec | 48 | 14 | Christmas week |
+| 4: Aerobic endurance | Build | 28 Dec – 3 Jan | 69 | 20 | +10% on 63 km |
 
-Replanned on 29 Nov after two weeks of illness (16 – 29 Nov), pending agreement. The old Block 2 recovery week and Block 3 (50 / 72 / 76 / 80 / 58 km) are replaced. Within the 15% maximum, the most possible from 34 km is about 60 km by the last week of December, so **80 km a week is not reachable by the end of 2026**. Projected: 63 km (4 – 10 Jan), 69 km (11 – 17 Jan), recovery (18 – 24 Jan), then 76 and 80 km in the weeks of 25 Jan and 1 Feb 2027.
+Replanned on 29 Nov after two weeks of illness (16 – 29 Nov). Agreed: return straight to the last pre-illness week (51.8 km) rather than build from 34 km, because that volume was already handled twice (26 Oct and 9 Nov). That is +53% on last week, so it sits outside the 15% rule in Principles.md by choice. The old Block 2 recovery week and Block 3 (50 / 72 / 76 / 80 / 58 km) are replaced. 80 km moves into January: projected 76 km (4 – 10 Jan) and 80 km (11 – 17 Jan), then a recovery week.
 
 ### Guidelines
 
@@ -46,20 +46,22 @@ Done: 34.0 km from 7 runs, 78% of running time in zones 1–2. The week before (
 
 Commutes were all 4.3–4.6 km but too quick for easy runs: 5:15–5:55/km at HR 147–150, with up to half the time in zone 3 (Thu 26 Nov: 5:16/km, 51% zone 3). Sunday's 7.3 km at 6:09/km and HR 137 is the best sign: lower HR than any easy run since October.
 
-## This week: 30 Nov – 6 Dec (Block 3, build week 1, 39 km)
+## This week: 30 Nov – 6 Dec (Block 3, build week 1, 52 km)
 
-All easy. Keep commutes at 6:00–6:10/km and HR under 145: they're now the main source of zone 3. Strides return on Thursday if Mon–Tue feel normal. Ben/Will call on Friday at 8am, so Friday is a run home only.
+Back to pre-illness volume, all easy. Keep commutes at 6:00–6:10/km and HR under 145: they're now the main source of zone 3. Ben/Will call on Friday at 8am, so Friday is a run home only.
+
+Safety valve: if Tuesday feels heavy, or easy runs sit above HR 150 at about 6:00/km, cut Sunday to 10 km and hold the week at about 45 km.
 
 | Day | Session | km |
 |---|---|---|
-| Mon 30 Nov | Run home easy, HR <145 | 5 |
-| Tue 1 Dec | Run in + run home, easy | 10 |
+| Mon 30 Nov | Run home, longer route, HR <145 | 8 |
+| Tue 1 Dec | Run in (5) + run home, longer route (7), easy | 12 |
 | Wed 2 Dec | Rest. Strength session (first since August: keep it light) | — |
-| Thu 3 Dec | Run in easy + run home with 6 × 20 s strides | 10 |
-| Fri 4 Dec | Run home easy (call at 8am) | 5 |
+| Thu 3 Dec | Run in easy (5) + run home with 6 × 20 s strides (5) | 10 |
+| Fri 4 Dec | Run home, longer route, with 6 × 20 s strides (call at 8am) | 7 |
 | Sat 5 Dec | Rest | — |
-| Sun 6 Dec | Long run, 6:10–6:20/km, HR ≤145 | 9 |
-| **Total** | | **39** |
+| Sun 6 Dec | Long run, 6:10–6:20/km, HR ≤148 (about 1 h 35 min) | 15 |
+| **Total** | | **52** |
 
 ## Progress
 
@@ -72,8 +74,8 @@ Updated by the coach agent after each Garmin sync. Actuals come from `v_runs` in
 | 9 – 15 Nov | 57 | 51.8 | 7 | 13.5 | 87% | 9% under (Fri run shortened, away at weekend). Long run HR 151 at 5:59/km |
 | 16 – 22 Nov | 59 | 8.9 | 2 | 4.5 | 75% | 85% under. Ill |
 | 23 – 29 Nov | 65 | 34.0 | 7 | 7.3 | 78% | 48% under. Ill. Commutes too quick (5:15–5:55/km), zones 1–2 under 80% |
-| 30 Nov – 6 Dec | 39 | | | | | |
-| 7 – 13 Dec | 45 | | | | | |
-| 14 – 20 Dec | 52 | | | | | |
-| 21 – 27 Dec | 40 | | | | | |
-| 28 Dec – 3 Jan | 57 | | | | | |
+| 30 Nov – 6 Dec | 52 | | | | | |
+| 7 – 13 Dec | 57 | | | | | |
+| 14 – 20 Dec | 63 | | | | | |
+| 21 – 27 Dec | 48 | | | | | |
+| 28 Dec – 3 Jan | 69 | | | | | |
