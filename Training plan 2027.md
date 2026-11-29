@@ -1,6 +1,6 @@
 # Training plan 2027
 
-Plan from 26 Oct 2026 to 3 Jan 2027, built from [Principles.md](Principles.md) and the 2026 goal in [Yearly goals.md](Yearly%20goals.md): **build aerobic base up to 80 km per week by the end of the year**.
+Plan from 26 Oct 2026 to 3 Jan 2027 (replanned 29 Nov after illness), built from [Principles.md](Principles.md) and the 2026 goal in [Yearly goals.md](Yearly%20goals.md): **build aerobic base up to 80 km per week by the end of the year**.
 
 Weeks run Monday to Sunday. Volumes are running km only.
 
@@ -20,13 +20,15 @@ Every block focuses on aerobic endurance. Build weeks increase by about 10% on t
 | 1: Aerobic endurance | Build | 26 Oct – 1 Nov | 52 | 17 | +15% on 45.7 km |
 | | Recovery | 2 – 8 Nov | 44 | 15 | New job week. 44 km is a ceiling, not a target |
 | 2: Aerobic endurance | Build | 9 – 15 Nov | 57 | 18 | +10% on 52 km |
-| | Build | 16 – 22 Nov | 59 | 16 | Cut from 63 to stay within +15% of 51.8 km (agreed 16 Nov) |
-| | Build | 23 – 29 Nov | 65 | 18 | Cut from 69, +10% (agreed 16 Nov) |
-| | Recovery | 30 Nov – 6 Dec | 50 | 15 | |
-| 3: Aerobic endurance | Build | 7 – 13 Dec | 72 | 20 | |
-| | Build | 14 – 20 Dec | 76 | 21 | |
-| | Build | 21 – 27 Dec | 80 | 22 | Christmas week. Swap with the next week if busy |
-| | Recovery | 28 Dec – 3 Jan | 58 | 16 | |
+| | Build | 16 – 22 Nov | 59 | 16 | Ill. 8.9 km done |
+| | Build | 23 – 29 Nov | 65 | 18 | Ill. 34 km of short easy runs done |
+| 3: Aerobic endurance | Build | 30 Nov – 6 Dec | 52 | 15 | Straight back to the 51.8 km of 9 – 15 Nov (agreed 29 Nov) |
+| | Build | 7 – 13 Dec | 57 | 16 | +10% |
+| | Build | 14 – 20 Dec | 63 | 18 | +10% |
+| | Recovery | 21 – 27 Dec | 48 | 14 | Christmas week |
+| 4: Aerobic endurance | Build | 28 Dec – 3 Jan | 69 | 20 | +10% on 63 km |
+
+Replanned on 29 Nov after two weeks of illness (16 – 29 Nov). Agreed: return straight to the last pre-illness week (51.8 km) rather than build from 34 km, because that volume was already handled twice (26 Oct and 9 Nov). That is +53% on last week, so it sits outside the 15% rule in Principles.md by choice. The old Block 2 recovery week and Block 3 (50 / 72 / 76 / 80 / 58 km) are replaced. 80 km moves into January: projected 76 km (4 – 10 Jan) and 80 km (11 – 17 Jan), then a recovery week.
 
 ### Guidelines
 
@@ -36,36 +38,30 @@ Every block focuses on aerobic endurance. Build weeks increase by about 10% on t
 - One strength session a week.
 - LMS on Tuesdays is paused for now. Run commutes to work (about 5 km each way) are available Mon–Fri.
 - Take a recovery week early if easy runs drift above HR 150 at about 6:00/km, or if a niggle lasts to the next morning.
+- After illness: drop back a week if resting HR is up, symptoms come back, or easy runs feel unusually hard.
 
-## Last week: 9 – 15 Nov (Block 2, build week 1, 57 km)
+## Last week: 23 – 29 Nov (Block 2, build week 3, 65 km, ill)
 
-Done: 51.8 km from 7 runs, 87% of running time in zones 1–2. Away at the weekend, so no Saturday or Sunday runs.
+Done: 34.0 km from 7 runs, 78% of running time in zones 1–2. The week before (16 – 22 Nov) was 8.9 km from 2 runs.
 
-| Day | Planned | Done |
-|---|---|---|
-| Mon 9 Nov | Strength + run home 10 km easy | 9.9 km, 5:48/km, HR 144. No strength session logged on Garmin |
-| Tue 10 Nov | Run in 7 + run home 7 | 5.4 km (5:53, HR 148) + 7.5 km (5:56, HR 146) |
-| Wed 11 Nov | Run in 5 with strides + run home 5 | 5.3 km (5:52, HR 149) + 4.5 km (5:14, HR 146) |
-| Thu 12 Nov | Long run to work 14 km, HR ≤150 | 13.5 km, 5:59/km, HR 151, 67% zones 1–2 (27 min zone 3) |
-| Fri 13 Nov | Run in 10 km with strides | Run home 5.7 km, 6:10/km, HR 140 |
-| Sat–Sun | Away | Rest |
+Commutes were all 4.3–4.6 km but too quick for easy runs: 5:15–5:55/km at HR 147–150, with up to half the time in zone 3 (Thu 26 Nov: 5:16/km, 51% zone 3). Sunday's 7.3 km at 6:09/km and HR 137 is the best sign: lower HR than any easy run since October.
 
-## This week: 16 – 22 Nov (Block 2, build week 2, 59 km)
+## This week: 30 Nov – 6 Dec (Block 3, build week 1, 52 km)
 
-The block target was 63 km, but that would have been +22% on last week's 51.8 km, over the 15% maximum in Principles.md. Agreed on 16 Nov: 59 km this week (+14%) and 65 km for 23 – 29 Nov (+10%). Block 3 targets (72/76/80) stay within the limits and the 80 km goal still lands in Christmas week.
+Back to pre-illness volume, all easy. Keep commutes at 6:00–6:10/km and HR under 145: they're now the main source of zone 3. Ben/Will call on Friday at 8am, so Friday is a run home only.
 
-No travel in the calendar, so the long run moves back to Sunday. Restructured on 16 Nov: Monday's run was missed, Wednesday evening is a work social Thursday may be drinks and Friday's run home isn't possible, so Thursday gets an evening run before drinks and Saturday becomes a run day. Keep the long run slower than last week: both recent long runs drifted above HR 150.
+Safety valve: if Tuesday feels heavy, or easy runs sit above HR 150 at about 6:00/km, cut Sunday to 10 km and hold the week at about 45 km.
 
 | Day | Session | km |
 |---|---|---|
-| Mon 16 Nov | Couldn't run home. Rest (strength session if it was done in the morning) | — |
-| Tue 17 Nov | Run home, longer route, easy + 6 × 20 s strides | 8 |
-| Wed 18 Nov | Run in, much longer route, easy: start at 6:05–6:10/km, HR ≤150. No run home (work social) | 13 |
-| Thu 19 Nov | Run in, very easy, HR <145 (5). Evening run before drinks, easy (8). Drop the evening run to 5 km if Wednesday's social leaves you tired | 13 |
-| Fri 20 Nov | Rest. Can't run home | — |
-| Sat 21 Nov | Easy + 6 × 20 s strides | 9 |
-| Sun 22 Nov | Long run: start at 6:10–6:15/km and keep HR ≤150 the whole way; walk 30 s or slow down if it creeps up (~1 h 40 min) | 16 |
-| **Total** | | **59** |
+| Mon 30 Nov | Run home, longer route, HR <145 | 8 |
+| Tue 1 Dec | Run in (5) + run home, longer route (7), easy | 12 |
+| Wed 2 Dec | Rest. Strength session (first since August: keep it light) | — |
+| Thu 3 Dec | Run in easy (5) + run home with 6 × 20 s strides (5) | 10 |
+| Fri 4 Dec | Run home, longer route, with 6 × 20 s strides (call at 8am) | 7 |
+| Sat 5 Dec | Rest | — |
+| Sun 6 Dec | Long run, 6:10–6:20/km, HR ≤148 (about 1 h 35 min) | 15 |
+| **Total** | | **52** |
 
 ## Progress
 
@@ -76,10 +72,10 @@ Updated by the coach agent after each Garmin sync. Actuals come from `v_runs` in
 | 26 Oct – 1 Nov | 52 | 52.2 | 5 | 16.9 | 82% | On target. Long run HR 154 drifted above 150 |
 | 2 – 8 Nov | 44 | 29.0 | 5 | 8.3 | 81% | 34% under (new job week; 44 was a ceiling). Hard 5 km on Sat replaced the long run |
 | 9 – 15 Nov | 57 | 51.8 | 7 | 13.5 | 87% | 9% under (Fri run shortened, away at weekend). Long run HR 151 at 5:59/km |
-| 16 – 22 Nov | 59 | | | | | |
-| 23 – 29 Nov | 65 | | | | | |
-| 30 Nov – 6 Dec | 50 | | | | | |
-| 7 – 13 Dec | 72 | | | | | |
-| 14 – 20 Dec | 76 | | | | | |
-| 21 – 27 Dec | 80 | | | | | |
-| 28 Dec – 3 Jan | 58 | | | | | |
+| 16 – 22 Nov | 59 | 8.9 | 2 | 4.5 | 75% | 85% under. Ill |
+| 23 – 29 Nov | 65 | 34.0 | 7 | 7.3 | 78% | 48% under. Ill. Commutes too quick (5:15–5:55/km), zones 1–2 under 80% |
+| 30 Nov – 6 Dec | 52 | | | | | |
+| 7 – 13 Dec | 57 | | | | | |
+| 14 – 20 Dec | 63 | | | | | |
+| 21 – 27 Dec | 48 | | | | | |
+| 28 Dec – 3 Jan | 69 | | | | | |
