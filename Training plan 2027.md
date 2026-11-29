@@ -50,17 +50,17 @@ Commutes were all 4.3–4.6 km but too quick for easy runs: 5:15–5:55/km at HR
 
 Back to pre-illness volume, all easy. Keep commutes at 6:00–6:10/km and HR under 145: they're now the main source of zone 3. Ben/Will call on Friday at 8am, so Friday is a run home only.
 
-Safety valve: if Tuesday feels heavy, or easy runs sit above HR 150 at about 6:00/km, cut Sunday to 10 km and hold the week at about 45 km.
+Long run moved to Wednesday (busy weekend, changed 29 Nov). Safety valve: if Monday or Tuesday feels heavy, or easy runs sit above HR 150 at about 6:00/km, cut Wednesday's long run to 10 km and hold the week at about 45 km.
 
 | Day | Session | km |
 |---|---|---|
 | Mon 30 Nov | Run home, longer route, HR <145 | 8 |
-| Tue 1 Dec | Run in (5) + run home, longer route (7), easy | 12 |
-| Wed 2 Dec | Rest. Strength session (first since August: keep it light) | — |
-| Thu 3 Dec | Run in easy (5) + run home with 6 × 20 s strides (5) | 10 |
+| Tue 1 Dec | Run in (5) + run home (5), easy. No strides: long run tomorrow | 10 |
+| Wed 2 Dec | Long run to work, longer route, 6:10–6:20/km, HR ≤148 (about 1 h 35 min). No run home | 15 |
+| Thu 3 Dec | Strength session (first since August: keep it light). Run home very easy, HR <140 | 5 |
 | Fri 4 Dec | Run home, longer route, with 6 × 20 s strides (call at 8am) | 7 |
-| Sat 5 Dec | Rest | — |
-| Sun 6 Dec | Long run, 6:10–6:20/km, HR ≤148 (about 1 h 35 min) | 15 |
+| Sat 5 Dec | Rest (busy weekend) | — |
+| Sun 6 Dec | Short easy run + 6 × 20 s strides, whenever it fits | 7 |
 | **Total** | | **52** |
 
 ## Progress
