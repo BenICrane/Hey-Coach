@@ -74,8 +74,8 @@ Updated by the coach agent after each Garmin sync. Actuals come from `v_runs` in
 | 9 – 15 Nov | 57 | 51.8 | 7 | 13.5 | 87% | 9% under (Fri run shortened, away at weekend). Long run HR 151 at 5:59/km |
 | 16 – 22 Nov | 59 | 8.9 | 2 | 4.5 | 75% | 85% under. Ill |
 | 23 – 29 Nov | 65 | 34.0 | 7 | 7.3 | 78% | 48% under. Ill. Commutes too quick (5:15–5:55/km), zones 1–2 under 80% |
-| 30 Nov – 6 Dec | 52 | | | | | |
-| 7 – 13 Dec | 57 | | | | | |
-| 14 – 20 Dec | 63 | | | | | |
+| 30 Nov – 6 Dec | 52 | 23.5 | 5 | 6.0 | 76% | 55% under. Planned 15 km long run on Wed was 4.2 km. No run Fri or Sun. Zones 1–2 under 80%: run in to work Tue and Wed at HR 148–152 with 36–52% zone 3 |
+| 7 – 13 Dec | 57 | 30.7 | 6 | 7.8 | 88% | 46% under. No run Tue or Sat. Evening runs HR 135–144, all easy. Fri run in (7.3 km) HR 151 at 5:41/km, 46% zone 3 |
+| 14 – 20 Dec | 63 | 45.6 (to Fri) | 8 | 9.6 | 82% | In progress, 17.4 km left for Sat–Sun. +49% on last week. Runs in to work carry the zone 3: Tue HR 153 at 5:21/km (49% zone 3), Wed 9.6 km 34% zone 3. Runs home 92–100% zones 1–2 |
 | 21 – 27 Dec | 48 | | | | | |
 | 28 Dec – 3 Jan | 69 | | | | | |
