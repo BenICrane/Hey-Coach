@@ -74,8 +74,8 @@ Updated by the coach agent after each Garmin sync. Actuals come from `v_runs` in
 | 9 – 15 Nov | 57 | 51.8 | 7 | 13.5 | 87% | 9% under (Fri run shortened, away at weekend). Long run HR 151 at 5:59/km |
 | 16 – 22 Nov | 59 | 8.9 | 2 | 4.5 | 75% | 85% under. Ill |
 | 23 – 29 Nov | 65 | 34.0 | 7 | 7.3 | 78% | 48% under. Ill. Commutes too quick (5:15–5:55/km), zones 1–2 under 80% |
-| 30 Nov – 6 Dec | 52 | | | | | |
-| 7 – 13 Dec | 57 | | | | | |
-| 14 – 20 Dec | 63 | | | | | |
+| 30 Nov – 6 Dec | 52 | 23.5 | 5 | 6.1 | 76% | 55% under. Wed long run planned 15 km, ran 4.2 km. Zones 1–2 under 80% |
+| 7 – 13 Dec | 57 | 30.7 | 6 | 7.9 | 88% | 46% under. Long run 7.9 km vs 16 planned |
+| 14 – 20 Dec | 63 | 45.6 | 8 | 9.6 | 82% | 28% under. Most runs (8) in any week in the log. Long run 9.6 km vs 18 planned |
 | 21 – 27 Dec | 48 | | | | | |
 | 28 Dec – 3 Jan | 69 | | | | | |
