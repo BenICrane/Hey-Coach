@@ -1,67 +1,70 @@
 # Training plan 2027
 
-Plan from 26 Oct 2026 to 3 Jan 2027 (replanned 29 Nov after illness), built from [Principles.md](Principles.md) and the 2026 goal in [Yearly goals.md](Yearly%20goals.md): **build aerobic base up to 80 km per week by the end of the year**.
+14-week **Brighton Marathon 2027** plan (**Mon 28 Dec 2026 – Sun 4 Apr 2027**), built from [Principles.md](Principles.md) and [Yearly goals.md](Yearly%20goals.md): **run Brighton Marathon in 3:30–3:35 (4:59–5:06/km)**.
 
 Weeks run Monday to Sunday. Volumes are running km only.
 
-## Starting point (last 8 weeks, to 25 Oct 2026)
+## Starting point (as of 28 Dec 2026)
 
-- Average about 26 km/week from 3 runs a week. Peak week 45.7 km (12 Oct), followed by 26.3 km (19 Oct), treated as a recovery week.
-- 76–97% of running time in HR zones 1–2 since September.
-- Easy pace about 6:00/km at HR 147–150.
-- No strength sessions since August.
+- 2026 base phase (26 Oct – 27 Dec): 275.8 km across 9 weeks (45 runs, 82.3% in HR zones 1–2).
+- Peak recent week: **45.6 km** (14–20 Dec, 8 runs, longest 9.6 km, 82% zones 1–2). Pre-illness peak: **52.2 km** (26 Oct – 1 Nov, longest 16.9 km).
+- Improving aerobic efficiency: easy pace moved from ~6:00–6:10/km (HR 142–148) in late October to ~5:22–5:45/km (HR 136–145) in mid-December.
+- Last run before reset: Fri 18 Dec (0 km logged during Christmas week, 21–27 Dec).
+- Recent 5 km effort: 4:32/km (22:40, HR 174) on 7 Nov.
+- No strength sessions logged on Garmin since August.
 
-## Blocks
+## Brighton Marathon blocks (28 Dec 2026 – 4 Apr 2027)
 
-Every block focuses on aerobic endurance. Build weeks increase by about 10% on the previous build week, and never more than 15%. Recovery weeks drop to about 70–85% of the previous week.
+Every block is 2–4 weeks, 75% progressive overload / 25% recovery, becoming more race-specific each block. Build weeks increase by ~10% (max 15%) on the previous build week. Recovery weeks drop to ~75% of the previous build week.
 
-| Block | Week | Dates | Target km | Long run km | Notes |
-|---|---|---|---|---|---|
-| 1: Aerobic endurance | Build | 26 Oct – 1 Nov | 52 | 17 | +15% on 45.7 km |
-| | Recovery | 2 – 8 Nov | 44 | 15 | New job week. 44 km is a ceiling, not a target |
-| 2: Aerobic endurance | Build | 9 – 15 Nov | 57 | 18 | +10% on 52 km |
-| | Build | 16 – 22 Nov | 59 | 16 | Ill. 8.9 km done |
-| | Build | 23 – 29 Nov | 65 | 18 | Ill. 34 km of short easy runs done |
-| 3: Aerobic endurance | Build | 30 Nov – 6 Dec | 52 | 15 | Straight back to the 51.8 km of 9 – 15 Nov (agreed 29 Nov) |
-| | Build | 7 – 13 Dec | 57 | 16 | +10% |
-| | Build | 14 – 20 Dec | 63 | 18 | +10% |
-| | Recovery | 21 – 27 Dec | 48 | 14 | Christmas week |
-| 4: Aerobic endurance | Build | 28 Dec – 3 Jan | 69 | 20 | +10% on 63 km |
-
-Replanned on 29 Nov after two weeks of illness (16 – 29 Nov). Agreed: return straight to the last pre-illness week (51.8 km) rather than build from 34 km, because that volume was already handled twice (26 Oct and 9 Nov). That is +53% on last week, so it sits outside the 15% rule in Principles.md by choice. The old Block 2 recovery week and Block 3 (50 / 72 / 76 / 80 / 58 km) are replaced. 80 km moves into January: projected 76 km (4 – 10 Jan) and 80 km (11 – 17 Jan), then a recovery week.
+| Block | Week | Dates | Target km | Long run km | Mon–Fri km (max 8 commutes) | Notes |
+|---|---|---|---|---|---|---|
+| 1: Aerobic endurance | Build | 28 Dec – 3 Jan | 46 | 14 | 32 | Return from Christmas break; all easy + strides |
+| | Build | 4 – 10 Jan | 52 | 16 | 36 | +13% vs prev build; 8 standard commutes |
+| | Build | 11 – 17 Jan | 58 | 18 | 40 | +12%; extend 1 run home to 8.5 km |
+| | Recovery | 18 – 24 Jan | 44 | 14 | 30 | 76% of prev build; 6–7 standard commutes |
+| 2: Lactate threshold | Build | 25 – 31 Jan | 64 | 21 | 43 | +10% on W3; Wed PM threshold (~11.5 km) |
+| | Build | 1 – 7 Feb | 70 | 24 | 46 | +9%; Wed PM threshold + Mon PM 7.5 km |
+| | Build | 8 – 14 Feb | 77 | 26 | 51 | +10%; Wed PM threshold + Mon/Thu PM 8.5 km |
+| | Recovery | 15 – 21 Feb | 58 | 18 | 40 | 75% of prev build; extend 1 run home to 8.5 km |
+| 3: Marathon race pace | Build | 22 – 28 Feb | 82 | 29 | 53 | +6%; hits 80+ km/wk; 3 extended runs home + MP in LR |
+| | Build | 1 – 7 Mar | 85 | 32 | 53 | Peak volume & longest run (practice gels/fuelling) |
+| | Build | 8 – 14 Mar | 85 | 30 | 55 | Hold peak; biggest MP long run (16–18 km @ 4:59–5:06/km) |
+| | Recovery | 15 – 21 Mar | 65 | 22 | 43 | 76% of peak; start of taper |
+| 4: Taper & race | Taper | 22 – 28 Mar | 52 | 16 | 36 | Short MP touch; cut volume |
+| | Race | 29 Mar – 4 Apr | ~30 + race | 42.2 | ~30 | Light shakeouts + **Brighton Marathon (Sun 4 Apr)** |
 
 ### Guidelines
 
-- At least 80% of running time in HR zones 1–2. Strides twice a week are the only intensity.
-- 5 runs a week in Blocks 1–2, rising to 6 in Block 3.
-- Long run no more than about 30% of weekly volume.
-- One strength session a week.
-- LMS on Tuesdays is paused for now. Run commutes to work (about 5 km each way) are available Mon–Fri.
-- Take a recovery week early if easy runs drift above HR 150 at about 6:00/km, or if a niggle lasts to the next morning.
-- After illness: drop back a week if resting HR is up, symptoms come back, or easy runs feel unusually hard.
+- **Intensity:** At least 80% of running time in HR zones 1–2.
+  - Block 1: all Zone 2 + strides 1–2×/week.
+  - Block 2: **1 weekly threshold session** (e.g. 4 × 6 min, 3 × 2 km cruise intervals, or 25–35 min continuous tempo at ~4:20–4:35/km with short jog recoveries) + weekly strides.
+  - Block 3: **marathon race-pace (4:59–5:06/km) blocks** inside the weekend long run (e.g. 10 → 14 → 16–18 km @ MP); Mon–Fri runs stay easy.
+- **Commute cap (max 8/week):** Standard commutes are ~4.5 km each way (36 km/week across **Mon PM, Tue AM/PM, Wed AM/PM, Thu AM/PM, Fri AM**). No Mon AM (bring kit in) and no Fri PM (take kit home).
+- **Keep extra distance on evenings:** Morning commutes stay short (4.5 km) and strictly Zone 2 (HR <145) — morning rushes were the main source of unwanted zone 3 in Nov–Dec.
+- **Peak-week template (85 km):** Mon PM 10 km · Tue 4.5 + 4.5 km · Wed 4.5 + 12 km · Thu 4.5 + 10 km · Fri AM 4.5 km · Sat rest · Sun 30–32 km long run.
+- **Spacing:** Keep at least one easy day (or rest) between a midweek threshold run and the weekend long run.
+- **Strength:** One short session/week through Block 2, tapering off in Blocks 3–4.
+- **Safety valve:** Take an early recovery week if easy runs drift above HR 150 at ~6:00/km, or if a niggle lasts to the next morning.
 
-## Last week: 23 – 29 Nov (Block 2, build week 3, 65 km, ill)
+## Last week: 21 – 27 Dec (Christmas week, 48 km target)
 
-Done: 34.0 km from 7 runs, 78% of running time in zones 1–2. The week before (16 – 22 Nov) was 8.9 km from 2 runs.
+Done: **0.0 km** (0 runs). Last logged run was Fri 18 Dec. Week of 14–20 Dec was **45.6 km** from 8 runs (82% zones 1–2, longest 9.6 km).
 
-Commutes were all 4.3–4.6 km but too quick for easy runs: 5:15–5:55/km at HR 147–150, with up to half the time in zone 3 (Thu 26 Nov: 5:16/km, 51% zone 3). Sunday's 7.3 km at 6:09/km and HR 137 is the best sign: lower HR than any easy run since October.
+## This week: 28 Dec – 3 Jan (Block 1, build week 1, 46 km)
 
-## This week: 30 Nov – 6 Dec (Block 3, build week 1, 52 km)
-
-Back to pre-illness volume, all easy. Keep commutes at 6:00–6:10/km and HR under 145: they're now the main source of zone 3. Ben/Will call on Friday at 8am, so Friday is a run home only.
-
-Long run moved to Wednesday (busy weekend, changed 29 Nov). Safety valve: if Monday or Tuesday feels heavy, or easy runs sit above HR 150 at about 6:00/km, cut Wednesday's long run to 10 km and hold the week at about 45 km.
+Return from the 10-day break — all easy in Zone 2 (HR <145). Seven standard ~4.5 km commutes (~31.5 km) plus one 14.5 km weekend long run.
 
 | Day | Session | km |
 |---|---|---|
-| Mon 30 Nov | Run home, longer route, HR <145 | 8 |
-| Tue 1 Dec | Run in (5) + run home (5), easy. No strides: long run tomorrow | 10 |
-| Wed 2 Dec | Long run to work, longer route, 6:10–6:20/km, HR ≤148 (about 1 h 35 min). No run home | 15 |
-| Thu 3 Dec | Strength session (first since August: keep it light). Run home very easy, HR <140 | 5 |
-| Fri 4 Dec | Run home, longer route, with 6 × 20 s strides (call at 8am) | 7 |
-| Sat 5 Dec | Rest (busy weekend) | — |
-| Sun 6 Dec | Short easy run + 6 × 20 s strides, whenever it fits | 7 |
-| **Total** | | **52** |
+| Mon 28 Dec | Run home (or easy run if off work), Zone 2, HR <145 | 4.5 |
+| Tue 29 Dec | Run in (4.5) + run home (4.5), Zone 2, HR <145 | 9 |
+| Wed 30 Dec | Run in (4.5) + run home with 6 × 20 s strides (4.5) | 9 |
+| Thu 31 Dec | Run in (4.5) easy, Zone 2, HR <145 (skip PM if busy) | 4.5 |
+| Fri 1 Jan | Run in / easy shakeout + 6 × 20 s strides (kit back PM) | 4.5 |
+| Sat 2 Jan | Rest | — |
+| Sun 3 Jan | Long run, Zone 2, HR ≤148 | 14.5 |
+| **Total** | | **46** |
 
 ## Progress
 
@@ -78,4 +81,17 @@ Updated by the coach agent after each Garmin sync. Actuals come from `v_runs` in
 | 7 – 13 Dec | 57 | 30.7 | 6 | 7.8 | 88% | 46% under. Strong HR control overall (Fri AM 7.3 km was 46% zone 3) |
 | 14 – 20 Dec | 63 | 45.6 | 8 | 9.6 | 82% | 28% under. Best week since mid-Nov; Tue/Wed AM runs 34–49% zone 3 |
 | 21 – 27 Dec | 48 | 0.0 | 0 | — | — | 100% under. Christmas week, no runs logged since Fri 18 Dec |
-| 28 Dec – 3 Jan | 69 | | | | | |
+| 28 Dec – 3 Jan | 46 | | | | | Brighton B1W1 |
+| 4 – 10 Jan | 52 | | | | | Brighton B1W2 |
+| 11 – 17 Jan | 58 | | | | | Brighton B1W3 |
+| 18 – 24 Jan | 44 | | | | | Brighton B1R |
+| 25 – 31 Jan | 64 | | | | | Brighton B2W1 |
+| 1 – 7 Feb | 70 | | | | | Brighton B2W2 |
+| 8 – 14 Feb | 77 | | | | | Brighton B2W3 |
+| 15 – 21 Feb | 58 | | | | | Brighton B2R |
+| 22 – 28 Feb | 82 | | | | | Brighton B3W1 |
+| 1 – 7 Mar | 85 | | | | | Brighton B3W2 |
+| 8 – 14 Mar | 85 | | | | | Brighton B3W3 |
+| 15 – 21 Mar | 65 | | | | | Brighton B3R |
+| 22 – 28 Mar | 52 | | | | | Brighton Taper |
+| 29 Mar – 4 Apr | 30 | | | | | Brighton Race Week (Sun 4 Apr) |
