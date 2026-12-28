@@ -53,17 +53,17 @@ Done: **0.0 km** (0 runs). Last logged run was Fri 18 Dec. Week of 14–20 Dec w
 
 ## This week: 28 Dec – 3 Jan (Block 1, build week 1, 46 km)
 
-Return from the 10-day break — all easy in Zone 2 (HR <145). Seven standard ~4.5 km commutes (~31.5 km) plus one 14.5 km weekend long run.
+Return from the 10-day break — all easy in Zone 2 (HR <145), fitted around WFH on Tuesday, a pre-work run on Wednesday, New Year's Eve off, and Friday rest.
 
 | Day | Session | km |
 |---|---|---|
-| Mon 28 Dec | Run home (or easy run if off work), Zone 2, HR <145 | 4.5 |
-| Tue 29 Dec | Run in (4.5) + run home (4.5), Zone 2, HR <145 | 9 |
-| Wed 30 Dec | Run in (4.5) + run home with 6 × 20 s strides (4.5) | 9 |
-| Thu 31 Dec | Run in (4.5) easy, Zone 2, HR <145 (skip PM if busy) | 4.5 |
-| Fri 1 Jan | Run in / easy shakeout + 6 × 20 s strides (kit back PM) | 4.5 |
-| Sat 2 Jan | Rest | — |
-| Sun 3 Jan | Long run, Zone 2, HR ≤148 | 14.5 |
+| Mon 28 Dec | Rest | — |
+| Tue 29 Dec | Easy (WFH), Zone 2, HR <145 | 8 |
+| Wed 30 Dec | Easy run before work, Zone 2, HR <145 | 7 |
+| Thu 31 Dec | Easy (day off), Zone 2, HR <145 + 6 × 20 s strides (60–90 s walk/jog recovery) | 9 |
+| Fri 1 Jan | Rest | — |
+| Sat 2 Jan | Easy, Zone 2, HR <145 + 6 × 20 s strides | 8 |
+| Sun 3 Jan | Long run, Zone 2, HR ≤148 | 14 |
 | **Total** | | **46** |
 
 ## Progress
